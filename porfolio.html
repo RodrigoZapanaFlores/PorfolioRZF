@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio | Rodrigo Zapana Flores</title>
+
+    <!-- FUENTES RETRO -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=VT323&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="porfolio.css">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+<nav class="navbar">
+    <div class="logo">
+        <img src="img/logoSup.png" alt="Logo 8 bits">
+        <a href="docu/FormacionProgramacion.pdf" target="_blank" class="btn">📄 Ver CV</a>
+    </div>
+
+    <!-- Botón hamburguesa -->
+    <div class="hamburger" id="hamburger">
+        &#9776; <!-- este es el icono de tres rayitas -->
+    </div>
+
+    <div class="nav-links" id="nav-links">
+        <a href="#inicio">Inicio</a>
+        <a href="#perfil">Perfil</a>
+        <a href="#proyectos">Proyectos</a>
+        <a href="#contacto">Contacto</a>
+    </div>
+</nav>
+
+
+    <!-- HEADER / CABECERA -->
+    <section id="inicio" class="section">
+        <h1 class="logo">Rodrigo Zapana Flores</h1>
+        <p class="subtitle">Web Developer Jr · Estudiante de DAW · Fan de Elliot Alderson</p>
+        <p class="quote"><i>"La curiosidad es el principio de la libertad." – Octavio Paz</i></p>
+    </section>
+
+    <!-- Perfil profesional -->
+    <section id="perfil" class="section">
+    <h2 class="pixel-title">LEVEL 1: PERFIL PROFESIONAL</h2>
+
+    <div class="perfil-contenedor">
+        
+        <!-- Foto izq-->
+        <div class="perfil-foto">
+            <img src="img/porfolioFoto.JPG" alt="Foto perfil">
+        </div>
+
+        <!-- Texto der-->
+        <div class="perfil-texto">
+            <p>
+                Bienvenido a mi portfolio !! soy Rodri estudiante de DAW en el IES Lope de Vega.
+                Durante 15 años trabajé en Hostelería, pero mi pasión por el avance tecnologico me llevó a cambiar de rumbo y enfocarme en el desarrollo web.
+            </p>
+            <p>
+                Empece haciendo cursos pequeños de la comunidad de madrid mientras dirigia una cocina.
+                Actualmente sigo reforzando mis conocimientos y aprendiendo nuevas tecnologías para dedicarme a esto.
+                Me considero alguien curioso y muy aplicado, tengo mucha hambre de mejorar, solo busco una oportunidad para realizar unas practicas o empezar mi carrera profesional en este ámbito.
+            </p>
+            <p>
+                Comence a trabajar a los 15 años lavando platos y hasta el dia de hoy he pasado por diferentes roles en hosteleria.
+                Esta experiencia me enseñó la importancia del trabajo en equipo, la disciplina y la resolución de problemas bajo presión.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+
+    <!-- PROYECTOS -->
+    <section id="proyectos" class="section">
+        <h2 class="pixel-title">LEVEL 2: PROYECTOS</h2>
+
+        <!-- Proyecto 1: Mini Juego Mario Retro -->
+<div class="proyecto proyecto-card">
+    <div class="proyecto-texto">
+        <h3 class="pixel-subtitle">Mini Juego: Mario Retro</h3>
+        <p>
+            Mini-juego desarrollado con HTML, CSS y JavaScript usando sprites pixelados. 
+            Demuestra lógica de programación, control de eventos, bucles y condicionales.
+        </p>
+        <p>
+            <strong>Objetivo:</strong> Practicar programación y lógica computacional, habilidades útiles para aprender ciberseguridad.
+        </p>
+
+        <p>
+            <a href="juego/index.html" target="_blank" class="btn">🎮 Jugar</a>
+            <a href="https://github.com/RodrigoZapanaFlores/MarioRetro/tree/main" target="_blank" class="btn">📁 Código en GitHub</a>
+        </p>
+
+        <!--  Tecnologías usadas -->
+        <div class="tecnologias">
+            <img src="img/logohtml.png" alt="HTML5">
+            <img src="img/logocss.png" alt="CSS3">
+            <img src="img/logojs.png" alt="JavaScript">
+        </div>
+    </div>
+
+    <div class="proyecto-imagen">
+        <img src="img/MarioPortadaPorfolio.jpg" alt="Mini Juego Mario Retro">
+    </div>
+</div>
+
+
+        <!-- Proyecto 2: Validación de formularios segura -->
+        <div class="proyecto">
+            <h3 class="pixel-subtitle">Validación de Formularios Segura</h3>
+            <p>
+                Proyecto simple que valida inputs de usuario usando JavaScript y expresiones regulares. 
+                Evita inyecciones básicas y demuestra conciencia de buenas prácticas de seguridad web.
+            </p>
+            <p>
+                <a href="proyectos/formularios.html" target="_blank" class="btn">Ver Proyecto</a>
+                <a href="https://github.com/RodrigoZapanaFlores/formularios-seguros" target="_blank" class="btn">📁 Código en GitHub</a>
+            </p>
+        </div>
+    </section>
+
+   <section id="contacto" class="section">
+    <h2 class="pixel-title">LEVEL 3: CONTACTO</h2>
+    <p>
+        Email: <span id="email-text">rodrigozapanaflores@gmail.com</span>
+        <button id="copy-email" class="btn-small">📋 Copiar</button>
+    </p>
+    <p>Teléfono: 698548962</p>
+    <p>
+        <a href="https://github.com/RodrigoZapanaFlores" target="_blank">GitHub</a> ·
+        <a href="https://www.linkedin.com/in/rodrigo-zapana-flores-b9a543256/" target="_blank">LinkedIn</a>
+    </p>
+    
+</section>
+
+
+    <!-- JS -->
+    <script src="porfolio.js"></script>
+</body>
+</html>
